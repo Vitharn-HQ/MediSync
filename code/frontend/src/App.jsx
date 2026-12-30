@@ -6,7 +6,7 @@ function App() {
   const [patientId, setPatientId] = useState('');
   const [record, setRecord] = useState({
     id: "P-101",
-    name: "Anand Gupta",
+    name: "Sample Patient",
     blood: "B+",
     history: ["Post-Op Recovery", "Dental Consultation"],
     lastVisit: "2026-03-22"
@@ -39,10 +39,10 @@ function App() {
         <div className="mt-auto p-5 bg-blue-50 rounded-3xl border border-blue-100">
           <div className="flex items-center gap-2 mb-2 text-blue-700">
             <Shield size={16} />
-            <span className="text-xs font-bold uppercase">SafeSync Active</span>
+            <span className="text-xs font-bold uppercase">Sample mode</span>
           </div>
           <p className="text-[10px] text-blue-600/70 leading-relaxed">
-            Your connection to the health network is encrypted with 256-bit AES protocol.
+            No secure health network is configured. Use fictional samples only.
           </p>
         </div>
       </aside>

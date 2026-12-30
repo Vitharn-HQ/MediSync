@@ -1,21 +1,15 @@
-# MediSync | Secure Health Network
-> A Vitarn-HQ Project Factory Production
+# MediSync — Vitharn Labs prototype
 
-![HealthTech Dashboard](https://img.shields.io/badge/Focus-Healthcare_Integrity-blue)
-![Secure](https://img.shields.io/badge/Security-AES_Cryptographic-emerald)
-![Project Type](https://img.shields.io/badge/Category-HealthTech-red)
+> Medical-record UI mock. This is not a production service.
 
-## 🌟 Introduction
-MediSync is a decentralized healthcare record management system. It ensures that patient data is secure, unified, and instantly available to authorized medical professionals, regardless of the institution.
+## Run the isolated UI
 
-## 📁 Project Structure
-- `code/backend/`: Secure API with cryptographic integrity checks (FastAPI).
-- `code/frontend/`: Professional clinical dashboard (React).
-- `docs/`: Technical specifications and clinical impact reports.
+```sh
+cd code/frontend
+npm install --ignore-scripts
+npm run dev -- --host 127.0.0.1
+# Build
+npm run build
+```
 
-## 🚀 Quick Start
-1. Start the health API: `cd code/backend && python main.py`
-2. Start the MediSync dashboard: `cd code/frontend && npm run dev`
-
----
-© 2026 Vitarn-HQ. All rights reserved.
+See [audit findings](docs/Labs-Audit.md) for actual implemented capabilities, limits and test evidence. Original design intent remains under docs/Abstract.md. Backend examples, where present, are not required for the browser prototype and are not authorized for production use.
